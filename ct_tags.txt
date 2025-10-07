@@ -1,0 +1,6 @@
+(7029, 100B): DetectorShape = "Cylindrical", "Spherical", or "Flat"
+(7031, 1001): φ = the azimuthal angle of the detector’s focal center (rad)
+(7031, 1002): z0 = the z location of the detector’s focal center (mm)
+(7031, 1003): ρ0 = the in-plane distance between the detector’s focal center and the isocenter (mm)
+(7037, 1009): “AXIAL” or “HELICAL”
+(7037, 100A): “FANBEAM” for third-generation CT geometry
